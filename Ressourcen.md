@@ -21,5 +21,5 @@ http://phonegap.com/about/
 http://docs.phonegap.com/getting-started/3-create-your-app/desktop/  
 https://software.intel.com/en-us/intel-xdk  
 
-// Eine To-do-Listen-App entwickeln - HTML5 und CSS3 
+// Eine To-do-Listen-App entwickeln - HTML5 und CSS3  
 https://www.youtube.com/watch?v=y1_uXqMvZP8  
