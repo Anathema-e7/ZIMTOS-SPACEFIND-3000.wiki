@@ -3,5 +3,5 @@ Mit der Implementierung der Benutzoberfläche wird schnell klar, wo welche featu
 Zum testen wird Dropbox benutzt. Die HTML-Dateien werden samt Assets hochgeladen und via öffentlichem Link aufgerufen.  
 
 11/11/2015  
-In der Bootstrap-Template branch wird dem Namen entsprechend eine Vorlage erstellt. Sollte die Gruppe dem Design des Template beistimmen, wird die branch mit der main-repo zusammengefasst und die Arbeit an einer Vollständigen Implementierung der UI begonnen.  
+In der Bootstrap-Template branch wird dem Namen entsprechend eine Vorlage erstellt. Sollte die Gruppe dem Design des Template beistimmen, wird die branch mit der main-repo zusammengefasst und die Arbeit an einer Vollständigen Implementierung der Benutzeroberfläche begonnen.  
 -A
