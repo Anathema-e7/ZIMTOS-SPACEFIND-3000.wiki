@@ -4,7 +4,7 @@ Das Design der Web App wird mit [Bootstrap](http://getbootstrap.com/) Komponente
 
 Links aus Moodle:
 
-// Einf�hrungen und Tutorials zu HTML 5 und Apps
+// Einführungen und Tutorials zu HTML 5 und Apps
 http://wiki.selfhtml.org/wiki/HTML/Tutorials/HTML5-Grundstruktur
 http://www.catswhocode.com/blog/how-to-create-offline-html5-web-apps-in-5-easy-steps
 http://www.stefan-muenz.de/HTML5-Handbuch
