@@ -1,4 +1,4 @@
-Das Design der Web App wird mit [Bootstrap](http://getbootstrap.com/) Komponenten erstellt.
+Das Design der Web App wird mithilfe von [Bootstrap](http://getbootstrap.com/) Komponenten erstellt.
 
 Links aus Moodle:
 
