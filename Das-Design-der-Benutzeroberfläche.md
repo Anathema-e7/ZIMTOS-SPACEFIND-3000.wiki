@@ -1,4 +1,5 @@
 Mit der Implementierung der benutzoberfläche wird schnell klar, wo welche features gebraucht werden. Es ist daher von Vorteil, einen Prototyp für die UI herzustellen, auf dessen Basis die Funktionen implementiert werden können.
 
-11/11/2015
+11/11/2015  
 In der Bootstrap-Template branch wird dem Namen entsprechend eine Vorlage erstellt. Sollte die Gruppe mit dem Design des Template übereinstimmen, wird die branch mit der main-repo zusammengefasst und die Arbeit an einer Vollständigen Implementierung begonnen.
+-A
