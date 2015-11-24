@@ -1,8 +1,6 @@
 Das Design der Web App wird mithilfe von [Bootstrap](http://getbootstrap.com/) Komponenten erstellt.  
 Das komplette Bootstrap Verzeichnis ist [hier](https://www.dropbox.com/sh/b3lte76wih00em2/AACMsxnob3rRqOCoWCxbWXj-a?dl=0) zu finden.
 
-Links aus Moodle:
-
 ### Einführungen und Tutorials zu HTML 5 und Apps  
 http://wiki.selfhtml.org/wiki/HTML/Tutorials/HTML5-Grundstruktur  
 http://www.catswhocode.com/blog/how-to-create-offline-html5-web-apps-in-5-easy-steps  
@@ -25,5 +23,4 @@ https://software.intel.com/en-us/intel-xdk
 ### Eine To-do-Listen-App entwickeln - HTML5 und CSS3  
 https://www.youtube.com/watch?v=y1_uXqMvZP8  
 
-### JQuery API-Dokumentation
-http://api.jquery.com
+ [JQuery API-Dokumentation](http://api.jquery.com)
