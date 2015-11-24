@@ -2,11 +2,11 @@ Das Design der Web App wird mithilfe von [Bootstrap](http://getbootstrap.com/) K
 Das komplette Bootstrap Verzeichnis ist [hier](https://www.dropbox.com/sh/b3lte76wih00em2/AACMsxnob3rRqOCoWCxbWXj-a?dl=0) zu finden.
 
 ### Einführungen und Tutorials zu HTML 5 und Apps  
-http://wiki.selfhtml.org/wiki/HTML/Tutorials/HTML5-Grundstruktur  
-http://www.catswhocode.com/blog/how-to-create-offline-html5-web-apps-in-5-easy-steps  
-http://www.stefan-muenz.de/HTML5-Handbuch  
-http://www.html-seminar.de/web-apps-erstellen.htm  
-http://www.selfhtml5.org/apps-programmieren/  
+- http://wiki.selfhtml.org/wiki/HTML/Tutorials/HTML5-Grundstruktur  
+- http://www.catswhocode.com/blog/how-to-create-offline-html5-web-apps-in-5-easy-steps  
+- http://www.stefan-muenz.de/HTML5-Handbuch  
+- http://www.html-seminar.de/web-apps-erstellen.htm  
+- http://www.selfhtml5.org/apps-programmieren/  
 
 ### Speziell MIT jquery mobile  
 http://www.w3schools.com/jquerymobile  
