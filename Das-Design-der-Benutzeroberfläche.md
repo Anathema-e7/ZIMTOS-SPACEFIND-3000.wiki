@@ -3,15 +3,15 @@ Mit der Implementierung der Benutzoberfläche wird schnell klar, wo welche Featu
 Zum Testen wird Dropbox benutzt. Die HTML-Dateien werden samt Assets hochgeladen und via öffentlichem Link aufgerufen.  
 
 
-**11/11/2015**
+**11.11.2015**
 > In dem Bootstrap-Template Zweig wird dem Namen entsprechend eine Vorlage erstellt. Sollte die Gruppe dem Design des Template beistimmen, wird die Arbeit an einer vollständigen Implementierung der Benutzeroberfläche begonnen.   
 
-**12/11/2015**  
+**12.11.2015**  
 > Die erste Version der Template ist fertig. Index.html ist gefüllt mit einigen Beispielementen, die anderen Seiten sind noch leer. Es sollte gemeinsam überlegt werden, welche Eingaben vom Nutzer gemacht werden können/sollten und in welcher Form die Ergebnisse dargestellt werden.
 
-**17/11/2015**
+**17.11.2015**
 > Nach einer kurzen Einweisung in die Template wurde ein [Konzept](https://www.dropbox.com/s/tqkwpvgov0iktlp/skizze%20ver2.jpg?dl=0) für die vollständige Benutzeroberfläche erstellt. Die Arbeitsaufteilung steht noch aus. 
-**19/11/2015**  
+**19.11.2015**  
 > Die Aufgabenverteilung lautet wie folgt:  
 Lisa:  
 - Eingabeseite für Stundenplan  
