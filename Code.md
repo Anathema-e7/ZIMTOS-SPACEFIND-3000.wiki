@@ -11,3 +11,5 @@
 - intensive Problemrecherche: wie navigiert man durch die Kursauswahl bei der Stundenplanabfrage?
   - ~~[AJAX / cross domain jsonp](https://stackoverflow.com/questions/15005500/loading-cross-domain-html-page-with-ajax/17299796#17299796)~~
   - Problem: [Same-origin policy](https://en.wikipedia.org/wiki/Same-origin_policy)
+  - ~~[Window replace mit javascript](https://stackoverflow.com/questions/16959476/how-to-go-to-a-url-using-jquery)~~
+  - [PhantomJS](http://phantomjs.org/) sieht nach der passenden Lösung aus!
