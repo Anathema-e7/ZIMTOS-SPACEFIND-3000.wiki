@@ -12,4 +12,5 @@
   - ~~[AJAX / cross domain jsonp](https://stackoverflow.com/questions/15005500/loading-cross-domain-html-page-with-ajax/17299796#17299796)~~
   - Problem: [Same-origin policy](https://en.wikipedia.org/wiki/Same-origin_policy)
   - ~~[Window replace mit javascript](https://stackoverflow.com/questions/16959476/how-to-go-to-a-url-using-jquery)~~
+  - ~~[Jquery click bzw check checkboxes](https://api.jquery.com/click/)~~
   - [PhantomJS](http://phantomjs.org/) sieht nach der passenden Lösung aus!
