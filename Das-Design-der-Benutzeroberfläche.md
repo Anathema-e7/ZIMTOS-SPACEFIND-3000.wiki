@@ -11,16 +11,13 @@ Zum testen wird Dropbox benutzt. Die HTML-Dateien werden samt Assets hochgeladen
 
 **17/11/2015**
 > Nach einer kurzen Einweisung in die Template wurde ein [Konzept](https://www.dropbox.com/s/tqkwpvgov0iktlp/skizze%20ver2.jpg?dl=0) für die vollständige Benutzeroberfläche erstellt. Die Arbeitsaufteilung steht noch aus. 
-
 **19/11/2015**  
-Die Aufgabenverteilung lautet wie folgt:  
+> Die Aufgabenverteilung lautet wie folgt:  
 Lisa:  
 - Eingabeseite für Stundenplan  
 - Eingabeseite für Lehrersuche  
-
 Kevin:  
 - Ausgabeseite für Stundenplan  
 - Ausgabeseite für Lehrersuche  
 - Interaktive Seite für Schulplan  
-
 Dynamische Inhaltgenerierung via PHP und Javascript wird vorerst ignoriert, Das HTML-Design muss vorliegen.
