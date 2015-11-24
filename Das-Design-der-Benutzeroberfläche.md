@@ -1,4 +1,4 @@
-Mit der Implementierung der Benutzoberfläche wird schnell klar, wo welche Features gebraucht werden. Es ist daher von Vorteil, einen Prototyp für die UI herzustellen, auf dessen Basis die Funktionen implementiert werden können.
+Mit der Implementierung der Benutzeroberfläche wird schnell klar, wo welche Features gebraucht werden. Es ist daher von Vorteil, einen Prototyp für die UI herzustellen, auf dessen Basis die Funktionen implementiert werden können.
 
 Zum Testen wird Dropbox benutzt. Die HTML-Dateien werden samt Assets hochgeladen und via öffentlichem Link aufgerufen.  
 
