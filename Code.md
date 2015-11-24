@@ -13,4 +13,5 @@
   - Problem: [Same-origin policy](https://en.wikipedia.org/wiki/Same-origin_policy)
   - ~~[Window replace mit javascript](https://stackoverflow.com/questions/16959476/how-to-go-to-a-url-using-jquery)~~
   - ~~[Jquery click bzw check checkboxes](https://api.jquery.com/click/)~~
+  - php fetch bzw cURL könnte gehen... aber das [hier](https://stackoverflow.com/questions/20554113/using-curl-on-a-website-with-javascript) liefert...
   - [PhantomJS](http://phantomjs.org/) sieht nach der passenden Lösung aus!
