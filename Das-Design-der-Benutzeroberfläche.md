@@ -16,7 +16,8 @@ Zum Testen wird Dropbox benutzt. Die HTML-Dateien werden samt Assets hochgeladen
 Lisa:  
 - Eingabeseite für Stundenplan  
 - Eingabeseite für Lehrersuche  
-Kevin:  
+
+> Kevin:  
 - Ausgabeseite für Stundenplan  
 - Ausgabeseite für Lehrersuche  
 - Interaktive Seite für Schulplan  
