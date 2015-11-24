@@ -9,7 +9,7 @@ In dem Bootstrap-Template Zweig wird dem Namen entsprechend eine Vorlage erstell
 Die erste Version der Template ist fertig. Index.html ist gefüllt mit einigen Beispielementen, die anderen Seiten sind noch leer. Es sollte gemeinsam überlegt werden, welche Eingaben vom Nutzer gemacht werden können/sollten und in welcher Form die Ergebnisse dargestellt werden.
 
 17/11/2015
-Nach einer kurzen Einweisung in die Template wurde ein Konzept für die vollständige Benutzeroberfläche erstellt. Die Arbeitsaufteilung steht noch aus.  
+Nach einer kurzen Einweisung in die Template wurde ein [Konzept](https://www.dropbox.com/s/tqkwpvgov0iktlp/skizze%20ver2.jpg?dl=0) für die vollständige Benutzeroberfläche erstellt. Die Arbeitsaufteilung steht noch aus. 
 
 19/11/2015  
 Die Aufgabenverteilung lautet wie folgt:  
@@ -22,4 +22,4 @@ Kevin:
 - Ausgabeseite für Lehrersuche  
 - Interaktive Seite für Schulplan  
 
-Dynamische Inhaltgenerierung via PHP und Javascript wird vorerst ignoriert.
+Dynamische Inhaltgenerierung via PHP und Javascript wird vorerst ignoriert, Das HTML-Design muss vorliegen.
