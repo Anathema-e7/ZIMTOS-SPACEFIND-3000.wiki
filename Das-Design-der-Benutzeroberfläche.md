@@ -16,6 +16,7 @@ Die Aufgabenverteilung lautet wie folgt:
 Lisa:  
 - Eingabeseite für Stundenplan  
 - Eingabeseite für Lehrersuche  
+
 Kevin:  
 - Ausgabeseite für Stundenplan  
 - Ausgabeseite für Lehrersuche  
