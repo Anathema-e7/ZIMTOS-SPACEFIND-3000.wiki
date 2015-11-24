@@ -1,5 +1,6 @@
-Das Design der Web App wird mithilfe von [Bootstrap](http://getbootstrap.com/) Komponenten erstellt.  
-Das komplette Bootstrap Verzeichnis ist [hier](https://www.dropbox.com/sh/b3lte76wih00em2/AACMsxnob3rRqOCoWCxbWXj-a?dl=0) zu finden.
+### Bootstrap Javascript, HTML-Elemente und CSS
+- http://getbootstrap.com/ 
+- https://www.dropbox.com/sh/b3lte76wih00em2/AACMsxnob3rRqOCoWCxbWXj-a?dl=0
 
 ### Einführungen und Tutorials zu HTML 5 und Apps  
 - http://wiki.selfhtml.org/wiki/HTML/Tutorials/HTML5-Grundstruktur  
