@@ -20,4 +20,5 @@ Kevin:
 - Ausgabeseite für Stundenplan  
 - Ausgabeseite für Lehrersuche  
 - Interaktive Seite für Schulplan  
-Dynamische Inhaltgenerierung via PHP und Javascript wird vorerst ignoriert, Das HTML-Design muss vorliegen.
+
+> Dynamische Inhaltgenerierung via PHP und Javascript wird vorerst ignoriert, Das HTML-Design muss vorliegen.
