@@ -24,3 +24,4 @@
 - Wieder eine Stunde später... 
   - [phantom-proxy](https://github.com/sheebz/phantom-proxy) scheint das zu sein, was ich will
   - bootstrap-source installiert, und grunt. einfach weil ^ node benutzt, und grunt auch... komisches reasoning, ich weiss :)
+  - anyway, feels like i'm on the right track. wow, web dev is HUGE.
