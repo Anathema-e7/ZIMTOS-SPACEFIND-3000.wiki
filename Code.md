@@ -25,3 +25,7 @@
   - [phantom-proxy](https://github.com/sheebz/phantom-proxy) scheint das zu sein, was ich will
   - bootstrap-source installiert, und grunt. einfach weil ^ node benutzt, und grunt auch... komisches reasoning, ich weiss :)
   - anyway, feels like i'm on the right track. wow, web dev is HUGE.
+- So, es reicht. Ich glaube, ich gehe zu tief ins rabbit-hole. Aber ich hab' immer noch keine Ahnung, wie man das Problem löst
+    - npm / node installiert. bzw phantom-proxy lokal installiert (funktioniert nicht, irgendwelche errors)
+    - abgesehen davon wurd mir beim testen gesagt, 'require' sei nicht definiert. Das liegt daran, dass es client javascript ist (siehe [hier](https://stackoverflow.com/questions/19059580/client-on-node-uncaught-referenceerror-require-is-not-defined)), allerdings hab ich jetzt echt keine Lust mehr, herauszufinden, wie man das ändert. Langsam ist Schluss für heute.
+    - Ach, uebrigens: im IRC hat niemand geantwortet
