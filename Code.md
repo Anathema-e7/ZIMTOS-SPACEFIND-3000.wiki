@@ -18,3 +18,5 @@
 ---
 **25.11.15**
 - Es kommt mir so vor, als sei PhantomJS ein bisschen overkill. 106 MB Download, hat ne executable... da muss es doch etwas einfacheres geben. Stichworte: headless browser / webkit
+- Scheint zu stimmen: http://ariya.ofilabs.com/2012/04/phantomjs-myths-busted.html
+- Okay, anderthalb Stunden später und ich hab immer noch keine Ahnung. Vielleicht unterschätze ich auch die Möglichkeiten von Bootstrap und sollte es selbst installieren und zum Laufen bringen, dann ergibt sich irgendwas. Ich habe jetzt erstmal im ##bootstrap IRC-Channel (freenode) gefragt, was die zu meinem Vorhaben sagen. Jetzt heisst es abwarten und Tee trinken.
