@@ -3,7 +3,7 @@ Mit der Implementierung der Benutzeroberfläche wird schnell klar, wo welche Fea
 Zum Testen wird Dropbox benutzt. Die HTML-Dateien werden samt Assets hochgeladen und via öffentlichem Link aufgerufen.  
 
 ---
-**11.11.2015**
+**11.11.2015**  
 In dem Bootstrap-Template Zweig wird dem Namen entsprechend eine Vorlage erstellt. Sollte die Gruppe dem Design des Template beistimmen, wird die Arbeit an einer vollständigen Implementierung der Benutzeroberfläche begonnen.   
 
 ---
