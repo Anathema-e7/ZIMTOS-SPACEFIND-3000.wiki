@@ -21,3 +21,6 @@
 - Scheint zu stimmen: http://ariya.ofilabs.com/2012/04/phantomjs-myths-busted.html
 - Okay, anderthalb Stunden später und ich hab immer noch keine Ahnung. Vielleicht unterschätze ich auch die Möglichkeiten von Bootstrap und sollte es selbst installieren und zum Laufen bringen, dann ergibt sich irgendwas. Ich habe jetzt erstmal im ##bootstrap IRC-Channel (freenode) gefragt, was die zu meinem Vorhaben sagen. Jetzt heisst es abwarten und Tee trinken.
 - http://www.taniarascia.com/what-is-bootstrap-and-how-do-i-use-it/ Tutorial lesen angesagt.
+- Wieder eine Stunde später... 
+  - [phantom-proxy](https://github.com/sheebz/phantom-proxy) scheint das zu sein, was ich will
+  - bootstrap-source installiert, und grunt. einfach weil ^ node benutzt, und grunt auch... komisches reasoning, ich weiss :)
