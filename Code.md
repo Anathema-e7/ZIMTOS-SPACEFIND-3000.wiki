@@ -1,11 +1,10 @@
 **23.11.15**
->
 - minimale Implementierung
 - Mittels JQuery wird die Tabelle des Stundenplans ausgelesen, zunaechst nur der von der OG3
 - Struktur wird nicht erkannt
 
+---
 **24.11.15**
->
 - erstellen einer struktur der html-tabelle(n)
 - auslesen des plans in json-objekte
 - intensive Problemrecherche: wie navigiert man durch die Kursauswahl bei der Stundenplanabfrage?
@@ -16,5 +15,6 @@
   - php fetch bzw cURL könnte gehen... aber das [hier](https://stackoverflow.com/questions/20554113/using-curl-on-a-website-with-javascript) liefert...
   - [PhantomJS](http://phantomjs.org/) sieht nach der passenden Lösung aus! ... a job for another day
 
+---
 **25.11.15**
 - Es kommt mir so vor, als sei PhantomJS ein bisschen overkill. 106 MB Download, hat ne executable... da muss es doch etwas einfacheres geben. Stichworte: headless browser / webkit
