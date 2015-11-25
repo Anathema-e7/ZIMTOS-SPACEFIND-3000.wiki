@@ -29,3 +29,4 @@
     - npm / node installiert. bzw phantom-proxy lokal installiert (funktioniert nicht, irgendwelche errors)
     - abgesehen davon wurd mir beim testen gesagt, 'require' sei nicht definiert. Das liegt daran, dass es client javascript ist (siehe [hier](https://stackoverflow.com/questions/19059580/client-on-node-uncaught-referenceerror-require-is-not-defined)), allerdings hab ich jetzt echt keine Lust mehr, herauszufinden, wie man das ändert. Langsam ist Schluss für heute.
     - Ach, uebrigens: im IRC hat niemand geantwortet
+    - da phantom-proxy nicht geht (und 3 jahre alt ist... toll, dass es auf der offiziellen seite verlinkt wird), bin ch noch auf das [hier](https://www.npmjs.com/package/phantom#functionality-details) gestossen... scheint auch so zu gehen? [related stackoverflow](https://stackoverflow.com/questions/28571601/how-do-i-set-proxy-in-phantomjs). So, jetzt reichts aber wirklich. Tabs schliessen und bald geht's weiter.
