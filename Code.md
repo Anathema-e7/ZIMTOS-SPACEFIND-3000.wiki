@@ -34,3 +34,5 @@
   - https://stackoverflow.com/questions/26773767/purpose-of-installing-bootstrap-through-npm
   - https://docs.npmjs.com/misc/faq#should-i-check-my-node-modules-folder-into-git
 So langsam kommt da was ins Rollen! Leider ist es schon spät und meine Finger tun weh => Pause.
+Eine letzte Sache: ich wette, das was ich hier grad fabriziere, könnte man auch viel einfacher lösen. Mit nem angepassten php GET/POST request z.b. ABER dann müsste dieser für jede Klasse, die Kurse hat, angepasst werden. Und halt aus der HTML rausgelesen... Naja, es wäre auch eine Lösung. Vielleicht. Aber irgendwie nicht so cool wie mit einem headless webkit proxy(die phantomjs npm geschichte) checkboxes zu checken und den button zu clicken. x]
+Ja.. schon absichtlich kompliziert. Egal. Macht Spaß.
