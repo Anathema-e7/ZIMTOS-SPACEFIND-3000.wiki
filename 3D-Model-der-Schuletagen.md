@@ -1,7 +1,8 @@
 **Okt/Nov.2015**
 
 Erarbeitung der Grundlagen von WebGL(Web Grafic Library).
-Darstellung von mehreren 2D-Objekten(Triangles zusamenngesetzt zu Quader) in einen Canvas.
+* Vertex und Fragment Shader
+Darstellung von mehreren Objekten(Triangles zusamenngesetzt zu Quader) im 2 dimensionalen Raum.
 
 **24.11.2015**
 
