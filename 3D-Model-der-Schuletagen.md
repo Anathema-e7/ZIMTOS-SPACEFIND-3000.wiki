@@ -1,6 +1,6 @@
 **Okt/Nov.2015**
 
-Erarbeitung der Grundlagen von WebGL(Web Grafic Library).
+Einarbeitung in die Grundlagen von WebGL(Web Grafic Library) und Grafikprogrammierung.
 * Vertex und Fragment Shader
 
 Darstellung von mehreren Objekten(Triangles zusamenngesetzt zu Quader) im 2 dimensionalen Raum.
