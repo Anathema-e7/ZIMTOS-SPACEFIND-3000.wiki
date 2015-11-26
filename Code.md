@@ -11,7 +11,7 @@ _"Cross-Origin Request Blocked: The Same Origin Policy disallows reading the rem
 Schon ueberlegt das als commit zu machen, aber es funktioniert ja nicht... also lass ich es
  - [CORS](http://www.html5rocks.com/en/tutorials/cors/) würde das Problem lösen, dazu müsste man die Admins des Schulservers fragen, bestimmte header einzubinden... okay, wie schon so oft festgestellt: WIR SIND JA EINE INFORMATIKSCHULE... also mit anderen worten: das wird nix.
  - vllt bringt ja ein [non ajax request](https://stackoverflow.com/questions/2054705/non-ajax-jquery-post-request) etwas
-
+- (much later) ERMAGERD. [IS DIS REEL LIFE... OR JUST FANTA SEA?](https://developer.mozilla.org/en-US/docs/Web/API/Window/postMessage)
 
 
 
