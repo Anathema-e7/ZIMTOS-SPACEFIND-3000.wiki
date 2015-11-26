@@ -7,7 +7,7 @@ Darstellung von mehreren Objekten(Triangles zusamenngesetzt zu Quader) im 2 dime
 
 **24.11.2015**
 
-Erarbeitung der Transformationsschritte vom 3 dimensionalen Raum zur 2D-Projektion auf einen Bildschirm.
+Erarbeitung der Transformationsschritte von Koordinaten im 3 dimensionalen Raum zum 2 dimensionalen Raum zur Projektion auf einen Bildschirm.
 
 1. Model Transformation
 2. View Trans.
