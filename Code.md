@@ -1,16 +1,20 @@
 **26.11.15**
 - OKAY, komplett andere Vorgehensweise: ueber PHP. Dazu muss man die seite bei xamp reinklatschen (in den htdocs ordner als eigener ordner)
-  - koennte klappen, probier ich auf jeden fall aus. wirkt einfacher als das da oben
+  - koennte klappen, probier ich auf jeden fall aus. wirkt einfacher als das da unten
   - https://teamtreehouse.com/community/using-bootstrap-with-php
   - http://www.tutorialspoint.com/shorttutorials/run-a-php-program-in-xampp-server
   - http://php.net/manual/en/function.file-get-contents.php
-- nochmal _konkret_ mit javascript getestet. 
- - Recherche:
+- nochmal __konkret__ mit javascript getestet. Recherche:
   - [HTTP Requests Information](http://www.w3schools.com/tags/ref_httpmethods.asp)
   - [How do I send a cross-domain POST request via JavaScript?](https://stackoverflow.com/questions/298745/how-do-i-send-a-cross-domain-post-request-via-javascript) Eines dieser Beispiele benutzt, gibt den erwarteten Error:  
-"Cross-Origin Request Blocked: The Same Origin Policy disallows reading the remote resource at http://www.oszimt.de/stundenplan/KPlan1.php?Klasse=OG+3. (Reason: CORS header 'Access-Control-Allow-Origin' missing)."
+_"Cross-Origin Request Blocked: The Same Origin Policy disallows reading the remote resource at http://www.oszimt.de/stundenplan/KPlan1.php?Klasse=OG+3. (Reason: CORS header 'Access-Control-Allow-Origin' missing)."_  
+Schon ueberlegt das als commit zu machen, aber es funktioniert ja nicht... also lass ich es
  - [CORS](http://www.html5rocks.com/en/tutorials/cors/) würde das Problem lösen, dazu müsste man die Admins des Schulservers fragen, bestimmte header einzubinden... okay, wie schon so oft festgestellt: WIR SIND JA EINE INFORMATIKSCHULE... also mit anderen worten: das wird nix.
  - vllt bringt ja ein [non ajax request](https://stackoverflow.com/questions/2054705/non-ajax-jquery-post-request) etwas
+
+
+
+
 ---
 **25.11.15**
 - Es kommt mir so vor, als sei PhantomJS ein bisschen overkill. 106 MB Download, hat ne executable... da muss es doch etwas einfacheres geben. Stichworte: headless browser / webkit / page automation
