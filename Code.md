@@ -36,3 +36,8 @@
 So langsam kommt da was ins Rollen! Leider ist es schon spät und meine Finger tun weh => Pause.
 Eine letzte Sache: ich wette, das was ich hier grad fabriziere, könnte man auch viel einfacher lösen. Mit nem angepassten php GET/POST request z.b. ABER dann müsste dieser für jede Klasse, die Kurse hat, angepasst werden. Und halt aus der HTML rausgelesen... Naja, es wäre auch eine Lösung. Vielleicht. Aber irgendwie nicht so cool wie mit einem headless webkit proxy(die phantomjs npm geschichte) checkboxes zu checken und den button zu clicken. x]
 Ja.. schon absichtlich kompliziert. Egal. Macht Spaß.
+
+---
+**26.11.15**
+- OKAY, komplett andere Vorgehensweise: ueber PHP. Dazu muss man die seite bei xamp reinklatschen (in den htdocs ordner als eigener ordner)
+- koennte klappen, probier ich auf jeden fall aus. wirkt einfacher als das da oben
