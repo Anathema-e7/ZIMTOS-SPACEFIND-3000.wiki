@@ -1,20 +1,16 @@
-**23.11.15**
-- minimale Implementierung
-- Mittels JQuery wird die Tabelle des Stundenplans ausgelesen, zunaechst nur der von der OG3
-- Struktur wird nicht erkannt
+**26.11.15**
+- OKAY, komplett andere Vorgehensweise: ueber PHP. Dazu muss man die seite bei xamp reinklatschen (in den htdocs ordner als eigener ordner)
+  - koennte klappen, probier ich auf jeden fall aus. wirkt einfacher als das da oben
+  - https://teamtreehouse.com/community/using-bootstrap-with-php
+  - http://www.tutorialspoint.com/shorttutorials/run-a-php-program-in-xampp-server
+  - http://php.net/manual/en/function.file-get-contents.php
+- nochmal _konkret_ mit javascript getestet. 
+ - Recherche:
+  - [HTTP Requests Information](http://www.w3schools.com/tags/ref_httpmethods.asp)
+    - [How do I send a cross-domain POST request via JavaScript?](https://stackoverflow.com/questions/298745/how-do-i-send-a-cross-domain-post-request-via-javascript) Eines dieser Beispiele benutzt, gibt den erwarteten Error: 
+              How do I send a cross-domain POST request via JavaScript?
 
----
-**24.11.15**
-- erstellen einer struktur der html-tabelle(n)
-- auslesen des plans in json-objekte
-- intensive Problemrecherche: wie navigiert man durch die Kursauswahl bei der Stundenplanabfrage?
-  - ~~[AJAX / cross domain jsonp](https://stackoverflow.com/questions/15005500/loading-cross-domain-html-page-with-ajax/17299796#17299796)~~
-  - Problem: [Same-origin policy](https://en.wikipedia.org/wiki/Same-origin_policy)
-  - ~~[Window replace mit javascript](https://stackoverflow.com/questions/16959476/how-to-go-to-a-url-using-jquery)~~
-  - ~~[Jquery click bzw check checkboxes](https://api.jquery.com/click/)~~
-  - php fetch bzw cURL könnte gehen... aber das [hier](https://stackoverflow.com/questions/20554113/using-curl-on-a-website-with-javascript) liefert...
-  - [PhantomJS](http://phantomjs.org/) sieht nach der passenden Lösung aus! ... a job for another day
-
+    
 ---
 **25.11.15**
 - Es kommt mir so vor, als sei PhantomJS ein bisschen overkill. 106 MB Download, hat ne executable... da muss es doch etwas einfacheres geben. Stichworte: headless browser / webkit / page automation
@@ -38,15 +34,19 @@ Eine letzte Sache: ich wette, das was ich hier grad fabriziere, könnte man auch
 Ja.. schon absichtlich kompliziert. Egal. Macht Spaß.
 
 ---
-**26.11.15**
-- OKAY, komplett andere Vorgehensweise: ueber PHP. Dazu muss man die seite bei xamp reinklatschen (in den htdocs ordner als eigener ordner)
-  - koennte klappen, probier ich auf jeden fall aus. wirkt einfacher als das da oben
-  - https://teamtreehouse.com/community/using-bootstrap-with-php
-  - http://www.tutorialspoint.com/shorttutorials/run-a-php-program-in-xampp-server
-  - http://php.net/manual/en/function.file-get-contents.php
-- nochmal _konkret_ mit javascript getestet. 
-  - Recherche:
-    - [HTTP Requests Information](http://www.w3schools.com/tags/ref_httpmethods.asp)
-- [How do I send a cross-domain POST request via JavaScript?](https://stackoverflow.com/questions/298745/how-do-i-send-a-cross-domain-post-request-via-javascript) Eines dieser Beispiele benutzt, gibt den erwarteten Error: How do I send a cross-domain POST request via JavaScript?
+**24.11.15**
+- erstellen einer struktur der html-tabelle(n)
+- auslesen des plans in json-objekte
+- intensive Problemrecherche: wie navigiert man durch die Kursauswahl bei der Stundenplanabfrage?
+  - ~~[AJAX / cross domain jsonp](https://stackoverflow.com/questions/15005500/loading-cross-domain-html-page-with-ajax/17299796#17299796)~~
+  - Problem: [Same-origin policy](https://en.wikipedia.org/wiki/Same-origin_policy)
+  - ~~[Window replace mit javascript](https://stackoverflow.com/questions/16959476/how-to-go-to-a-url-using-jquery)~~
+  - ~~[Jquery click bzw check checkboxes](https://api.jquery.com/click/)~~
+  - php fetch bzw cURL könnte gehen... aber das [hier](https://stackoverflow.com/questions/20554113/using-curl-on-a-website-with-javascript) liefert...
+  - [PhantomJS](http://phantomjs.org/) sieht nach der passenden Lösung aus! ... a job for another day
 
-    
+---
+**23.11.15**
+- minimale Implementierung
+- Mittels JQuery wird die Tabelle des Stundenplans ausgelesen, zunaechst nur der von der OG3
+- Struktur wird nicht erkannt
