@@ -41,3 +41,6 @@ Ja.. schon absichtlich kompliziert. Egal. Macht Spaß.
 **26.11.15**
 - OKAY, komplett andere Vorgehensweise: ueber PHP. Dazu muss man die seite bei xamp reinklatschen (in den htdocs ordner als eigener ordner)
 - koennte klappen, probier ich auf jeden fall aus. wirkt einfacher als das da oben
+- https://teamtreehouse.com/community/using-bootstrap-with-php
+- http://www.tutorialspoint.com/shorttutorials/run-a-php-program-in-xampp-server
+- http://php.net/manual/en/function.file-get-contents.php
