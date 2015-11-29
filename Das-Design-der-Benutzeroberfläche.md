@@ -1,6 +1,6 @@
 Mit der Implementierung der Benutzeroberfläche wird schnell klar, wo welche Features gebraucht werden. Es ist daher von Vorteil, einen Prototyp für die UI herzustellen, auf dessen Basis die Funktionen implementiert werden können.
 
-Zum Testen wird Dropbox benutzt. Die HTML-Dateien werden samt Assets hochgeladen und via öffentlichem Link aufgerufen.  
+Die erste Konzeptzeichung für die UI ist [hier](https://www.dropbox.com/s/to6bt528ki9bzh5/UI%20Vorschlag%201.jpg?dl=0) zu finden.
 
 ---
 **11.11.2015**  
@@ -29,8 +29,12 @@ Kevin:
 Dynamische Inhaltgenerierung via PHP und Javascript wird vorerst ignoriert, Das HTML-Design muss vorliegen.
 
 ---
+**26.11.2015** 
+[Die Konzepte für die Eingabeseiten wurden konkretisiert](https://www.dropbox.com/s/vaumbmppfxvjmfq/UI%20Vorschlag%204.png?dl=0).
+
+---
 **30.11.2015** 
-Für eine verbesserte logische Struktur wurde das Konzept der UI leicht geändert. 
+Für eine verbesserte logische Struktur wurde [das Konzept der UI leicht geändert](https://www.dropbox.com/s/gzpan3k6dk2ew34/UI%20Vorschlag%205.png?dl=0). 
 - Bei dem ersten Aufruf der Web-App wird eien Setup Seite aufgerufen, welche den Nutzer dazu aufruft, seine Klasse und Kurse einzugeben
 - Bei jedem anderem Aufruf ist der Stundenplan die Hauptseite, eine Eingabeseite für Stundenpläne ist nicht mehr nötig
 - Alle anderen Einstellungen sind in einer seperaten Settings-Seite möglich.
