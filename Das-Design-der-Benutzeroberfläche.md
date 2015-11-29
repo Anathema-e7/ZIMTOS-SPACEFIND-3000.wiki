@@ -29,3 +29,8 @@ Kevin:
 Dynamische Inhaltgenerierung via PHP und Javascript wird vorerst ignoriert, Das HTML-Design muss vorliegen.
 
 ---
+**30.11.2015** 
+Für eine verbesserte logische Struktur wurde das Konzept der UI leicht geändert. 
+- Bei dem ersten Aufruf der Web-App wird eien Setup Seite aufgerufen, welche den Nutzer dazu aufruft, seine Klasse und Kurse einzugeben
+- Bei jedem anderem Aufruf ist der Stundenplan die Hauptseite, eine Eingabeseite für Stundenpläne ist nicht mehr nötig
+- Alle anderen Einstellungen sind in einer seperaten Settings-Seite möglich.
