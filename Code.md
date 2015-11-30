@@ -1,4 +1,4 @@
-**27.11.15**
+**29.11.15**
 - mit Kevin über's design gesprochen
 - phonegap und bootstrap getestet, erste test-builds gemacht. funktioniert einwandfrei zunächst (jquery musste noch runtergeladen werden fürs dropdown menü)
 - persistenz könnte mit SQLite umgesetzt werden, vielleicht gibt es einfachere lösungen
