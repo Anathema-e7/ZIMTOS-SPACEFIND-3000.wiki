@@ -31,6 +31,10 @@ Dynamische Inhaltgenerierung via PHP und Javascript wird vorerst ignoriert, Das 
 ---
 **26.11.2015**  
 [Die Konzepte für die Eingabeseiten wurden konkretisiert](https://www.dropbox.com/s/vaumbmppfxvjmfq/UI%20Vorschlag%204.png?dl=0).
+- Dropdownmenü für Klasse
+- Dropdownmenü mit TIckboxes für Kurse
+- TIckboxes für den Turnus
+- Eingabefelder für Lehrernamen
 
 ---
 **30.11.2015**  
