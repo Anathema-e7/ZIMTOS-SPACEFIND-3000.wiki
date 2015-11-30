@@ -1,3 +1,12 @@
+**30.11.15**
+- recherche zu datenpersistenz auf phonegap betrieben... es gibt viele lösungen, aber
+[diese](https://stackoverflow.com/questions/6647474/how-to-implement-an-sqlite-database-in-phonegap) stackoverflow-frage hat mich auf **[lawnchair](http://brian.io/lawnchair/)** gebracht! Aus der beschreibung:  
+
+    >A Lawnchair is sorta like a couch except smaller and outside. Perfect for HTML5 mobile apps that need a lightweight, adaptive, simple and elegant persistence solution. 
+
+    Das sieht so aus als waere es perfekt fuer unsere zwecke. und open source! https://github.com/brianleroux/lawnchair Ich hoffe nur, dass das noch up to date ist :/ also noch funktioniert... mal schauen, desmnaechst testen
+
+---
 **29.11.15**
 - mit Kevin über's design gesprochen
 - phonegap und bootstrap getestet, erste test-builds gemacht. funktioniert einwandfrei zunächst (jquery musste noch runtergeladen werden fürs dropdown menü)
