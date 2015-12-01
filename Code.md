@@ -1,3 +1,9 @@
+**1.12.15**
+- jquery parse versteht nun block/wochentag des stundenplans.
+- hab cors anywhere in stundenplan.html eingebunden... der post funktioniert, aber irgendwie das parsen nicht mehr. versteh halt jquery noch nicht so ganz, deswegen is das eher schwierig zu aendern. (denn davor wurde das dokument selbst analysiert... kp)
+- [diese](https://stackoverflow.com/questions/20196442/parse-xmlhttprequest-responsetext-with-jquery) SO-frage koennte weiterhelfen, hab zwar schon viel damit versucht aber vielleicht ja doch
+
+---
 **30.11.15**
 - recherche zu datenpersistenz auf phonegap betrieben... es gibt viele lösungen, aber
 [diese](https://stackoverflow.com/questions/6647474/how-to-implement-an-sqlite-database-in-phonegap) stackoverflow-frage hat mich auf **[lawnchair](http://brian.io/lawnchair/)** gebracht! Aus der beschreibung:  
