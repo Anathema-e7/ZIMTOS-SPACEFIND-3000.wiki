@@ -1,3 +1,9 @@
+**2.12.15**
+- parsen funktioniert! yay. diese [antwort](https://stackoverflow.com/questions/7428583/jquery-response-from-the-post-method) hat's gebracht. das problem ist, dass der request asynchron getätigt wird, und deswegen mit dem responseText nur in der callback-funktion des requests gearbeitet werden kann. danach ist dieser nicht mehr definiert. (mit fachjargon um mich schmeiss)
+- werd dann noch n cleanup machen... bzw wahrscheinlich kann ich einfach $.post() benutzen.
+
+
+---
 **1.12.15**
 - jquery parse versteht nun block/wochentag des stundenplans.
 - hab cors anywhere in stundenplan.html eingebunden... der post funktioniert, aber irgendwie das parsen nicht mehr. versteh halt jquery noch nicht so ganz, deswegen is das eher schwierig zu aendern. (denn davor wurde das dokument selbst analysiert... kp)
