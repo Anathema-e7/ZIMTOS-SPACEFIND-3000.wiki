@@ -19,6 +19,7 @@ Erarbeitung der Transformationsschritte von Koordinaten im 3 dimensionalen Raum 
 **2/3.12.2015**
 
 Erarbeitung von:
+
 -Rotation und Bewegung von Objekten im 3 dimensionalen Raum
 -Mouseevents zur direkten Manipulation der Objekte
 
