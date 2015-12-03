@@ -15,3 +15,11 @@ Erarbeitung der Transformationsschritte von Koordinaten im 3 dimensionalen Raum 
 4. Perspective Division
 5. Viewport Trans.
 6. Normal Trans.
+
+**2/3.12.2015**
+
+Erarbeitung von:
+-Rotation und Bewegung von Objekten im 3 dimensionalen Raum
+-Mouseevents zur direkten Manipulation der Objekte
+
+-Beginn der Modulierung
