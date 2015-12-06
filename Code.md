@@ -1,8 +1,17 @@
+**6.12.15**
+- kann jetzt beliebigen block der og3 auf der seite anzeigen... ABER
+- wird aufm handy nicht angezeigt => ich brauch anscheinend jquery mobile https://demos.jquerymobile.com/1.1.0/docs/pages/phonegap.html
+- und hier wird gesagt, bootstrap und jquery mobile seien nicht kompatibel https://stackoverflow.com/questions/18636919/can-i-use-bootstrap-3-together-with-jquery-mobile
+- schoen, dass man die wichtigen dinge erst am ende erfaehrt. bzw sie davor ignoriert. ffs.
+
+
+---
 **3.12.15**
 - cleanup done, $.ajax wird benutzt. laeuft. code is kuerzer denn je.
 - komische errors: http://imgur.com/anskWdO
   naja, es liegt an der schulwebsite und is nur ne warnung. aber vllt werden die requests kleiner wenn man die png irgendwie nicht anfragt...? kp. vielleicht auch nicht so wichtig
 
+---
 **2.12.15**
 - parsen funktioniert! yay. diese [antwort](https://stackoverflow.com/questions/7428583/jquery-response-from-the-post-method) hat's gebracht. das problem ist, dass der request asynchron getätigt wird, und deswegen mit dem responseText nur in der callback-funktion des requests gearbeitet werden kann. danach ist dieser nicht mehr definiert. (mit fachjargon um mich schmeiss)
 - werd dann noch n cleanup machen... bzw wahrscheinlich kann ich einfach $.post() benutzen.
