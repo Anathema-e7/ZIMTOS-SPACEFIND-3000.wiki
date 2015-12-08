@@ -42,3 +42,11 @@ Für eine verbesserte logische Struktur wurde [das Konzept der UI leicht geände
 - Bei dem ersten Aufruf der Web-App wird eien Setup Seite aufgerufen, welche den Nutzer dazu aufruft, seine Klasse und Kurse einzugeben
 - Bei jedem anderem Aufruf ist der Stundenplan die Hauptseite, eine Eingabeseite für Stundenpläne ist nicht mehr nötig
 - Alle anderen Einstellungen sind in einer seperaten Settings-Seite möglich.  
+
+---
+*08.12.2015
+Angesichts der baldigen Neuauflage des Schulplansystems und Inkompatiblität zwischen mehreren Frameworks werden einige Funktionen gekürzt. [Die neue Zeichnung klärt auf:](https://www.dropbox.com/s/dtzzuqo5sw6ywat/UI%20Vorschlag%206.png?dl=0)
+- Bei der Lehrersuche wird jediglich nur ein Block angezeigt werden können.
+- Der Stundenplan wird vorerst nur für die OG3 funktionieren.
+- Eine Zentrale Optionseite ist mit der Kürzung der Funktionen nicht mehr erforderlich.
+- Die Startseite wird wieder den Nutzer in die Features einführen.
