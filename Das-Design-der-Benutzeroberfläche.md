@@ -44,9 +44,13 @@ Für eine verbesserte logische Struktur wurde [das Konzept der UI leicht geände
 - Alle anderen Einstellungen sind in einer seperaten Settings-Seite möglich.  
 
 ---
-*08.12.2015
+**08.12.2015**
 Angesichts der baldigen Neuauflage des Schulplansystems und Inkompatiblität zwischen mehreren Frameworks werden einige Funktionen gekürzt. [Die neue Zeichnung klärt auf:](https://www.dropbox.com/s/dtzzuqo5sw6ywat/UI%20Vorschlag%206.png?dl=0)
 - Bei der Lehrersuche wird jediglich nur ein Block angezeigt werden können.
 - Der Stundenplan wird vorerst nur für die OG3 funktionieren.
 - Eine Zentrale Optionseite ist mit der Kürzung der Funktionen nicht mehr erforderlich.
 - Die Startseite wird wieder den Nutzer in die Features einführen.
+
+---
+**09.12.2015**
+Für alle essentielle Seiten steht eine erste Version bereit. Während die Funktionen weiter implementiert werden, können Layout und Design weiter verändert werden, da sie im Moment noch etwas grob aussehen.
