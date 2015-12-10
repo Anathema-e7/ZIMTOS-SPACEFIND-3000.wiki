@@ -1,3 +1,6 @@
+# Implementierung (Nathanael Sandy)
+
+---
 **9.12.15**
 - Stundenplan ist implementiert, bis auf die Darstellung (charset, umlaute) funktioniert es
 - fehlt noch implementierung der kursauswahl/settings und der abgespeckten lehrersuche
