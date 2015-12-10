@@ -1,3 +1,10 @@
+**Anforderung:**
+* Darstelung der einzelnen Etagen der Schule OSZIMT im 3 dimensionalen Raum via Blöcken
+* Manipulation der Ansicht (x-,y-Achse) (finished)
+* Anzeigen der Raumnummern
+* Highlighting der Blöcke zur Raumfindung
+
+
 **Okt/Nov.2015**
 
 Einarbeitung in die Grundlagen von WebGL(Web Grafic Library) und Grafikprogrammierung.
