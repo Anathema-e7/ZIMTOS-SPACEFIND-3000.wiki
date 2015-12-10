@@ -7,9 +7,10 @@
 
 **Okt/Nov.2015**
 
-Einarbeitung in die Grundlagen von WebGL(Web Grafic Library) und Grafikprogrammierung.
+Einarbeitung in die Grundlagen von WebGL(Web Grafic Library) JavaScript/HTML.
 * Canvas
 * Vertex und Fragment Shader
+* WebGl Methoden (attachShader, bindBuffer, bufferData...)
 
 Darstellung von mehreren Objekten(Triangles zusamenngesetzt zu Quader) im 2 dimensionalen Raum.
 
