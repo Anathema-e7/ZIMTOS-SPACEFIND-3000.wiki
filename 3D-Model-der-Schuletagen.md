@@ -1,6 +1,6 @@
 **Anforderung:**
 * Darstelung der einzelnen Etagen der Schule OSZIMT im 3 dimensionalen Raum via Blöcken
-* Manipulation der Ansicht (x-,y-Achse) (finished)
+* Manipulation der Ansicht (x-,y-Achse)
 * Anzeigen der Raumnummern
 * Highlighting der Blöcke zur Raumfindung
 
