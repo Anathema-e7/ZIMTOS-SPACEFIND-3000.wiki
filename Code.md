@@ -1,3 +1,9 @@
+**9.12.15**
+- Stundenplan ist implementiert, bis auf die Darstellung (charset, umlaute) funktioniert es
+- fehlt noch implementierung der kursauswahl/settings und der abgespeckten lehrersuche
+
+
+---
 **6.12.15**
 - kann jetzt beliebigen block der og3 auf der seite anzeigen... ABER
 - **wird aufm handy nicht angezeigt** => ich brauch anscheinend jquery mobile https://demos.jquerymobile.com/1.1.0/docs/pages/phonegap.html
