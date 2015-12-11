@@ -4,6 +4,7 @@
 - Stundenplandaten der Schulwebseite werden abgefragt, analysiert und wiedergegeben
 - Benutzer kann Kurse auswählen, die er belegt
 - Die Daten können durchsucht werden, um einen Lehrer zu einem bestimmten Zeitpunkt zu finden
+- Die belegten Kurse können ausgewählt werden und auch geändert.
 
 ## Erklärung der Implementierung
 Nachdem sich herausgestellt hat, dass die Schulsoftware im nächsten Semester geändert wird, wurden die Anforderungen heruntergeschraubt: es wird nur ein Stundenplan, der der Klasse OG3, abgefragt und analysiert. Die Abfrage passiert mittels einem HTTP POST Request, der durch jQuery umgesetzt wird. Die Analyse erfolgt über jQuery-Selektoren und anschließende Zuweisung von Objekten, die jeweils einen Unterrichtsblock beschreiben. Um den Stundenplan zu füllen, wird auf die IDs der einzelnen Blöcke zugegriffen und dessen Inhalt geändert. ~~Hier muss noch die Kursauswahl eingebunden werden.~~ Außerdem werden die Farben eines Blockes geändert, wenn dieser ein Vertretungsblock ist oder der Block ausfällt. Freiblöcke sind unsichtbar. 
