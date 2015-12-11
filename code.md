@@ -8,7 +8,7 @@
 ## Erklärung der Implementierung
 Nachdem sich herausgestellt hat, dass die Schulsoftware im nächsten Semester geändert wird, wurden die Anforderungen heruntergeschraubt: es wird nur ein Stundenplan, der der Klasse OG3, abgefragt und analysiert. Die Abfrage passiert mittels einem HTTP POST Request, der durch jQuery umgesetzt wird. Die Analyse erfolgt über jQuery-Selektoren und anschließende Zuweisung von Objekten, die jeweils einen Unterrichtsblock beschreiben. Um den Stundenplan zu füllen, wird auf die IDs der einzelnen Blöcke zugegriffen und dessen Inhalt geändert. Hier muss noch die Kursauswahl eingebunden werden. Die Lehrersuche fehlt auch noch, ist aber über den erstellten localStorage relativ einfach.
 
-
+\pagebreak
 ## Entwicklertagebuch (developer log)
 **9.12.15**
 - Stundenplan ist implementiert, bis auf die Darstellung (charset, umlaute) funktioniert es
