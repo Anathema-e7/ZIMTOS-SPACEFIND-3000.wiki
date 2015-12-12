@@ -1,4 +1,4 @@
-# Implementierung
+# Implementierung der Logikschicht
 >von Nathanael Sandy
 
 ## Anforderungen
