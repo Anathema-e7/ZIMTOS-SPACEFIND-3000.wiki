@@ -1,3 +1,6 @@
+#Das 3D Model der Schuletagen
+>von Sebastian Balsabre-Andrae
+
 ##Anforderungen
 * Darstelung der einzelnen Etagen der Schule OSZIMT im 3 dimensionalen Raum via Blöcken
 * Manipulation der Ansicht (x-,y-Achse)
