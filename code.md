@@ -1,4 +1,5 @@
-# Implementierung (Nathanael Sandy)
+# Implementierung
+>von Nathanael Sandy
 
 ## Anforderungen
 - Stundenplandaten der Schulwebseite werden abgefragt, analysiert und wiedergegeben
