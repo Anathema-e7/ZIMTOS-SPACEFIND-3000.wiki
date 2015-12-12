@@ -1,3 +1,6 @@
+#Das Design der Benutzeroberfläche
+>von Kevin Wisotzki und Lisa Anselmi
+
 ##Anforderungen
 
 Es sind zu erstellen:
@@ -79,7 +82,7 @@ Trotz der Kürzung von mehreren Funktion wird die Optionsseite wieder eingeführ
 
 ---
 **11.12.2015**  
-Alle Eingabeseiten und Stundenplan wurden überarbeitet. Komponenten sind zentriert und konsistent in einer Bildschirmbreite bis 748 px.
+Alle Eingabeseiten und Stundenplan wurden überarbeitet. Komponenten sind zentriert und konsistent in einer Bildschirmbreite bis 768 px.
 Änderungen:  
 
 lehrersuche.html & planwahl.html
