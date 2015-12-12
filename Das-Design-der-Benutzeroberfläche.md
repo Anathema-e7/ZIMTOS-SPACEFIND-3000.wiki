@@ -1,4 +1,4 @@
-##Anforderungen:
+##Anforderungen
 
 Es sind zu erstellen:
 - Eine Start/Begrüßungsseite
