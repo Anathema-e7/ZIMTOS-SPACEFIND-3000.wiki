@@ -48,7 +48,7 @@ Für eine verbesserte logische Struktur wurde [das Konzept der UI leicht geände
 Angesichts der baldigen Neuauflage des Schulplansystems und Inkompatiblität zwischen mehreren Frameworks werden einige Funktionen gekürzt. [Die neue Zeichnung klärt auf:](https://www.dropbox.com/s/dtzzuqo5sw6ywat/UI%20Vorschlag%206.png?dl=0)
 - Bei der Lehrersuche wird jediglich nur ein Block angezeigt werden können.
 - Der Stundenplan wird vorerst nur für die OG3 funktionieren.
-- Eine Zentrale Optionseite ist mit der Kürzung der Funktionen nicht mehr erforderlich.
+- Eine Zentrale Seite mit allen Einstellungen ist mit der Kürzung der Funktionen nicht mehr erforderlich.
 - Die Startseite wird wieder den Nutzer in die Features einführen.
 
 ---
@@ -64,6 +64,10 @@ lehrersuche.html
 - Eingabefeld für den Lehrernamen
 - Dropdown-Menüs für Wochentag- und Blockauswahl
 - Button zum Übernehmen der Eingaben  
+
+---
+**10.12.2015**
+Trotz der Kürzung von mehreren Funktion wird die Optionsseite wieder eingeführt, vorerst nur mit einer Verlinkung zu planwahl.html. In Zukunft soll diese Seite verhindern, dass der User entweder nur ein mal die Kurse wählen kann, oder jedes mal durch planwahl.html gehen muss, um zu stundenplan.html zu kommen. Eine off-canvas sidebar auf stundenplan.html könnte das Wechseln von Kursen auch ermöglichen, aber zum testen und weiterimplementieren reicht eine Optionsseite aus.
 
 ---
 **11.12.2015**
