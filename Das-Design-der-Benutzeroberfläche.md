@@ -53,4 +53,27 @@ Angesichts der baldigen Neuauflage des Schulplansystems und Inkompatiblität zwi
 
 ---
 **09.12.2015**
-Für alle essentielle Seiten steht eine erste Version bereit. Während die Funktionen weiter implementiert werden, können Layout und Design weiter verändert werden, da sie im Moment noch etwas grob aussehen.
+Für alle essentielle Seiten steht eine erste Version bereit. Während die Funktionen weiter implementiert werden, können Layout und Design weiter verändert werden, da sie im Moment noch etwas grob aussehen. 
+Was ist neu:  
+
+planwahl.html  
+- Dropdown-Menü mit Tickboxes für die Kurswahl
+- Buttom zum Übernehmen der Eingaben (leitet vorerst nur weiter zu stundenplan.html)
+
+lehrersuche.html
+- Eingabefeld für den Lehrernamen
+- Dropdown-Menüs für Wochentag- und Blockauswahl
+- Button zum Übernehmen der Eingaben  
+
+---
+**11.12.2015**
+Alle Eingabeseiten und Stundenplan wurden überarbeitet. Komponenten sind zentriert und konsistent in einer Bildschirmbreite bis 748 px.
+Änderungen:  
+
+lehrersuche.html & planwahl.html
+- Komponenten zentriert
+- Breite der Kompontenten angepasst
+
+stundenplan.html
+- Block- und Zeitanzeigen sind jetzt immer links vom Block
+- Eine Wochentagsleiste erlaubt das Wechseln zu den verschiedenen Wochentagen, die Anordnungen bleiben bei Skalierungen konsistent
