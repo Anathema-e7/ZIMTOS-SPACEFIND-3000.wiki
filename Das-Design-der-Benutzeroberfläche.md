@@ -1,8 +1,16 @@
-Mit der Implementierung der Benutzeroberfläche wird schnell klar, wo welche Features gebraucht werden. Es ist daher von Vorteil, einen Prototyp für die UI herzustellen, auf dessen Basis die Funktionen implementiert werden können.
+##Anforderungen:
 
+Es sind zu erstellen:
+- Eine Start/Begrüßungsseite
+- Ein- und Ausgabeseiten für Lehrersuche und Stundenpläne
+- Eine Vorlage, in die der 3D Stundenplan eingebunden werden kann
+
+Mit der Implementierung der Benutzeroberfläche wird schnell klar, wo welche Features gebraucht werden. Es ist daher von Vorteil, einen Prototyp für die UI herzustellen, auf dessen Basis die Funktionen implementiert werden können.
 Die erste Konzeptzeichung für die UI ist [hier](https://www.dropbox.com/s/to6bt528ki9bzh5/UI%20Vorschlag%201.jpg?dl=0) zu finden.
 
----
+Zur Implementierung eignet sich die Bootstrap Bibliothek, um der Seite einen zeitlichen Look zu verleihen, dabei aber für Handydisplays kompakt bleiben.
+##Protokoll
+
 **11.11.2015**  
 In dem Bootstrap-Template Zweig wird dem Namen entsprechend eine Vorlage erstellt. Sollte die Gruppe dem Design des Template beistimmen, wird die Arbeit an einer vollständigen Implementierung der Benutzeroberfläche begonnen.   
 
@@ -33,7 +41,7 @@ Dynamische Inhaltgenerierung via PHP und Javascript wird vorerst ignoriert, Das 
 [Die Konzepte für die Eingabeseiten wurden konkretisiert](https://www.dropbox.com/s/vaumbmppfxvjmfq/UI%20Vorschlag%204.png?dl=0).
 - Dropdownmenü für Klasse
 - Dropdownmenü mit Tickboxes für Kurse
-- TIckboxes für den Turnus
+- Tickboxes für den Turnus
 - Eingabefelder für Lehrernamen
 
 ---
@@ -44,7 +52,7 @@ Für eine verbesserte logische Struktur wurde [das Konzept der UI leicht geände
 - Alle anderen Einstellungen sind in einer seperaten Settings-Seite möglich.  
 
 ---
-**08.12.2015**
+**08.12.2015**  
 Angesichts der baldigen Neuauflage des Schulplansystems und Inkompatiblität zwischen mehreren Frameworks werden einige Funktionen gekürzt. [Die neue Zeichnung klärt auf:](https://www.dropbox.com/s/dtzzuqo5sw6ywat/UI%20Vorschlag%206.png?dl=0)
 - Bei der Lehrersuche wird jediglich nur ein Block angezeigt werden können.
 - Der Stundenplan wird vorerst nur für die OG3 funktionieren.
@@ -52,7 +60,7 @@ Angesichts der baldigen Neuauflage des Schulplansystems und Inkompatiblität zwi
 - Die Startseite wird wieder den Nutzer in die Features einführen.
 
 ---
-**09.12.2015**
+**09.12.2015**  
 Für alle essentielle Seiten steht eine erste Version bereit. Während die Funktionen weiter implementiert werden, können Layout und Design weiter verändert werden, da sie im Moment noch etwas grob aussehen. 
 Was ist neu:  
 
@@ -66,11 +74,11 @@ lehrersuche.html
 - Button zum Übernehmen der Eingaben  
 
 ---
-**10.12.2015**
+**10.12.2015**  
 Trotz der Kürzung von mehreren Funktion wird die Optionsseite wieder eingeführt, vorerst nur mit einer Verlinkung zu planwahl.html. In Zukunft soll diese Seite verhindern, dass der User entweder nur ein mal die Kurse wählen kann, oder jedes mal durch planwahl.html gehen muss, um zu stundenplan.html zu kommen. Eine off-canvas sidebar auf stundenplan.html könnte das Wechseln von Kursen auch ermöglichen, aber zum testen und weiterimplementieren reicht eine Optionsseite aus.
 
 ---
-**11.12.2015**
+**11.12.2015**  
 Alle Eingabeseiten und Stundenplan wurden überarbeitet. Komponenten sind zentriert und konsistent in einer Bildschirmbreite bis 748 px.
 Änderungen:  
 
