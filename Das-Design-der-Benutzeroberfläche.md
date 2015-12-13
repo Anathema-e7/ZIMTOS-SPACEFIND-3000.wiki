@@ -23,7 +23,7 @@ Die erste Version der Template ist fertig. Index.html ist gefüllt mit einigen B
 
 ---
 **17.11.2015**
-Nach einer kurzen Einweisung in die Template wurde ein [Konzept](https://www.dropbox.com/s/tqkwpvgov0iktlp/skizze%20ver2.jpg?dl=0) für die vollständige Benutzeroberfläche erstellt. Die Arbeitsaufteilung steht noch aus. 
+Nach einer kurzen Einweisung in die Template wurde ein [Konzept](https://www.dropbox.com/s/j74yt2qvzdhj49w/UI%20Vorschlag%203.jpg?dl=0) für die vollständige Benutzeroberfläche erstellt. Die Arbeitsaufteilung steht noch aus. 
 
 ---
 **19.11.2015**  
